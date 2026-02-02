@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiểm tra 40 phút đầu giờ</title>
+</head>
+<body>
+    <h1>Hello World</h1>
+    <script>
+        let num = parseInt(prompt("Nhập số cần tính toán"));
+        let tongFizz = 0;
+
+        console.log(`${num} là số ${num % 2 === 0 ? "chẵn" : "lẻ"}`);
+        if (num % 3 === 0 && num % 5 === 0){
+            console.log("FizzBuzz");
+        } else if (num % 3 === 0){
+            console.log("Fizz");
+            if (num < 50){
+                tongFizz += i;
+            }
+        } else if (num % 5 === 0){
+            console.log("Buzz");
+        }
+        console.log("Tổng các số in ra 'Fizz' là:", tongFizz);
+
+
+        if(num > 0){
+            console.log(`${num} là số dương`);
+        } else if (num < 0){
+            console.log(`${num} là số âm`);
+        } else {
+            console.log("Đây là số 0");
+        }
+
+
+        if (num > 0) {
+            for (let i = 1; i <= num; i++) {
+                console.log(i);
+            }
+        } else {
+            console.log("Giá trị n không hợp lệ để tạo dãy số");
+        }
+
+    </script>
+</body>
+</html>
